@@ -1,0 +1,27 @@
+2026-04-03 11:17:46.642 [main] INFO  org.example.ConsoleApp - Консольное приложение запущено
+2026-04-03 11:19:31.669 [main] DEBUG org.example.ConsoleApp - Попытка создания пользователя: name=йцукен, email=фывапр, age=34
+2026-04-03 11:19:31.673 [main] DEBUG org.example.UserDao - Попытка сохранить пользователя: фывапр
+2026-04-03 11:19:31.680 [main] INFO  org.example.HibernateUtil - Инициализация Hibernate SessionFactory...
+2026-04-03 11:19:32.051 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-03 11:19:33.004 [main] INFO  org.example.HibernateUtil - SessionFactory успешно создана
+2026-04-03 11:19:33.064 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name) 
+    values
+        (?, ?, ?, ?)
+2026-04-03 11:19:33.093 [main] INFO  org.example.UserDao - Пользователь успешно сохранён. ID: 14, Email: фывапр
+2026-04-03 11:19:52.982 [main] DEBUG org.example.UserDao - Поиск пользователя по ID: 14
+2026-04-03 11:19:52.994 [main] DEBUG org.hibernate.SQL - 
+    select
+        u1_0.id,
+        u1_0.age,
+        u1_0.created_at,
+        u1_0.email,
+        u1_0.name 
+    from
+        user_table u1_0 
+    where
+        u1_0.id=?
+2026-04-03 11:19:53.003 [main] INFO  org.example.UserDao - Пользователь найден. ID: 14, Email: фывапр

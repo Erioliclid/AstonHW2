@@ -16,6 +16,6 @@
         <property name="hibernate.hbm2ddl.auto">update</property>
 
         <!-- Entity mapping -->
-        <mapping class="org.example.User"/>
+        <mapping class="org.example.UserEntity"/>
     </session-factory>
 </hibernate-configuration>
