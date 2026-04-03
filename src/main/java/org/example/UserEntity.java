@@ -5,10 +5,10 @@ import java.time.LocalDate;
 
 @Entity
 @Table(name = "user_table")
-public class User {
+public class UserEntity {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.SEQUENCE)
     private Long id;
 
     @Column
@@ -20,23 +20,23 @@ public class User {
     @Column
     private int age;
 
-    @Column
-    private LocalDate created_at;
+    @Column(name = "created_at")
+    private LocalDate createdAt;
 
-    public User(){}
-    public User(String name, String email, int age) {
+    public UserEntity(){}
+    public UserEntity(String name, String email, int age) {
         this.name = name;
         this.email = email;
         this.age = age;
-        created_at = LocalDate.now();
+        createdAt = LocalDate.now();
     }
 
-    public LocalDate getCreated_at() {
-        return created_at;
+    public LocalDate getCreatedAt() {
+        return createdAt;
     }
 
-    public void setCreated_at(LocalDate created_at) {
-        this.created_at = created_at;
+    public void setCreatedAt(LocalDate created_at) {
+        this.createdAt = created_at;
     }
 
     public int getAge() {
@@ -78,7 +78,7 @@ public class User {
                 ", name='" + name + '\'' +
                 ", email='" + email + '\'' +
                 ", age=" + age +
-                ", created_at=" + created_at +
+                ", created_at=" + createdAt +
                 '}';
     }
 }
