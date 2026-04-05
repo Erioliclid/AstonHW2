@@ -25,3 +25,2247 @@
     where
         u1_0.id=?
 2026-04-03 11:19:53.003 [main] INFO  org.example.UserDao - Пользователь найден. ID: 14, Email: фывапр
+2026-04-04 22:51:55.548 [main] INFO  org.example.ConsoleApp - Консольное приложение запущено
+2026-04-04 22:52:35.165 [main] INFO  org.example.ConsoleApp - Консольное приложение запущено
+2026-04-04 22:54:07.631 [main] INFO  org.example.ConsoleApp - Консольное приложение запущено
+2026-04-05 21:12:37.153 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:12:37.392 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-05 21:12:38.152 [main] DEBUG org.hibernate.SQL - 
+    create global temporary table HTE_user_table(age integer, createdAt date, rn_ integer not null, id bigint, email varchar(255), name varchar(255), primary key (rn_)) transactional
+2026-04-05 21:12:38.267 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:12:38.269 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:12:38.273 [main] DEBUG org.hibernate.SQL - 
+    create sequence user_table_SEQ start with 1 increment by 50
+2026-04-05 21:12:38.276 [main] DEBUG org.hibernate.SQL - 
+    create table user_table (
+        age integer,
+        created_at date,
+        id bigint not null,
+        email varchar(255),
+        name varchar(255),
+        primary key (id)
+    )
+2026-04-05 21:12:38.294 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:12:38.306 [main] INFO  org.example.HibernateUtil - Инициализация Hibernate SessionFactory...
+2026-04-05 21:12:38.342 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:12:38.636 [main] INFO  org.example.HibernateUtil - SessionFactory успешно создана
+2026-04-05 21:12:38.918 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:12:38.937 [main] INFO  org.example.UserDaoImpl - Найдено 4 пользователей
+2026-04-05 21:12:38.939 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 4
+2026-04-05 21:12:38.947 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:38.962 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:38.967 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 4, Email: Golubev
+2026-04-05 21:12:38.967 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 11
+2026-04-05 21:12:38.968 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:38.969 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:38.970 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 11, Email: John@gmail.com
+2026-04-05 21:12:38.971 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 12
+2026-04-05 21:12:38.971 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:38.972 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:38.973 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 12, Email: Cyril@gmail.com
+2026-04-05 21:12:38.973 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 14
+2026-04-05 21:12:38.973 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:38.974 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:38.974 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 14, Email: фывапр
+2026-04-05 21:12:38.977 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: unique@mail.com
+2026-04-05 21:12:38.979 [main] DEBUG org.hibernate.SQL - 
+    select
+        nextval('user_table_SEQ')
+2026-04-05 21:12:38.985 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:12:38.988 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 1, Email: unique@mail.com
+2026-04-05 21:12:38.988 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по email: unique@mail.com
+2026-04-05 21:12:39.015 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.email=?
+2026-04-05 21:12:39.017 [main] INFO  org.example.UserDaoImpl - Пользователь найден по email: unique@mail.com
+2026-04-05 21:12:39.027 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:12:39.028 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:12:39.030 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:12:39.030 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 1
+2026-04-05 21:12:39.030 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.032 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:39.033 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 1, Email: unique@mail.com
+2026-04-05 21:12:39.033 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: a@mail.com
+2026-04-05 21:12:39.033 [main] DEBUG org.hibernate.SQL - 
+    select
+        nextval('user_table_SEQ')
+2026-04-05 21:12:39.035 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:12:39.035 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 2, Email: a@mail.com
+2026-04-05 21:12:39.035 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: b@mail.com
+2026-04-05 21:12:39.036 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:12:39.037 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 3, Email: b@mail.com
+2026-04-05 21:12:39.037 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:12:39.037 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:12:39.039 [main] INFO  org.example.UserDaoImpl - Найдено 2 пользователей
+2026-04-05 21:12:39.041 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:12:39.041 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:12:39.043 [main] INFO  org.example.UserDaoImpl - Найдено 2 пользователей
+2026-04-05 21:12:39.043 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 2
+2026-04-05 21:12:39.043 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.044 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:39.045 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 2, Email: a@mail.com
+2026-04-05 21:12:39.045 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 3
+2026-04-05 21:12:39.045 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.046 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:39.047 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 3, Email: b@mail.com
+2026-04-05 21:12:39.047 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: old@mail.com
+2026-04-05 21:12:39.048 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:12:39.049 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 4, Email: old@mail.com
+2026-04-05 21:12:39.049 [main] DEBUG org.example.UserDaoImpl - Попытка обновить пользователя с ID: 4
+2026-04-05 21:12:39.051 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.056 [main] DEBUG org.hibernate.SQL - 
+    update
+        user_table 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2026-04-05 21:12:39.059 [main] INFO  org.example.UserDaoImpl - Пользователь успешно обновлён. ID: 4, Email: old@mail.com
+2026-04-05 21:12:39.060 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 4
+2026-04-05 21:12:39.060 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.061 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 4, Email: old@mail.com
+2026-04-05 21:12:39.063 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:12:39.063 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:12:39.065 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:12:39.065 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 4
+2026-04-05 21:12:39.065 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.066 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:39.066 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 4, Email: old@mail.com
+2026-04-05 21:12:39.067 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: del@mail.com
+2026-04-05 21:12:39.067 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:12:39.068 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 5, Email: del@mail.com
+2026-04-05 21:12:39.068 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 5
+2026-04-05 21:12:39.069 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.070 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:12:39.070 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 5, Email: del@mail.com
+2026-04-05 21:12:39.070 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 5
+2026-04-05 21:12:39.070 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.071 [main] ERROR org.example.UserDaoImpl - Ошибка при поиске пользователя по ID: 5
+jakarta.persistence.EntityNotFoundException: No entity of type `org.example.UserEntity` existed for key `5`
+	at org.hibernate.internal.AbstractSharedSessionContract.notFound(AbstractSharedSessionContract.java:428)
+	at org.hibernate.internal.AbstractSharedSessionContract.get(AbstractSharedSessionContract.java:482)
+	at org.hibernate.internal.SessionImpl.get(SessionImpl.java:151)
+	at org.example.UserDaoImpl.getUserById(UserDaoImpl.java:35)
+	at org.example.UserDaoImplIT.testDeleteUser(UserDaoImplIT.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:93)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:48)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$0(InterceptingLauncher.java:41)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:40)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:48)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:67)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2026-04-05 21:12:39.076 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:12:39.076 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:12:39.077 [main] INFO  org.example.UserDaoImpl - Найдено 0 пользователей
+2026-04-05 21:12:39.078 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: test@test.com
+2026-04-05 21:12:39.078 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:12:39.079 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 6, Email: test@test.com
+2026-04-05 21:12:39.080 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 6
+2026-04-05 21:12:39.080 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:12:39.080 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 6, Email: test@test.com
+2026-04-05 21:12:39.083 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:12:39.084 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:17:59.056 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:17:59.236 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-05 21:17:59.910 [main] DEBUG org.hibernate.SQL - 
+    create global temporary table HTE_user_table(age integer, createdAt date, rn_ integer not null, id bigint, email varchar(255), name varchar(255), primary key (rn_)) transactional
+2026-04-05 21:18:00.037 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:18:00.040 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:18:00.047 [main] DEBUG org.hibernate.SQL - 
+    create sequence user_table_SEQ start with 1 increment by 50
+2026-04-05 21:18:00.052 [main] DEBUG org.hibernate.SQL - 
+    create table user_table (
+        age integer,
+        created_at date,
+        id bigint not null,
+        email varchar(255),
+        name varchar(255),
+        primary key (id)
+    )
+2026-04-05 21:18:00.064 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: unique@mail.com
+2026-04-05 21:18:00.065 [main] INFO  org.example.HibernateUtil - Инициализация Hibernate SessionFactory...
+2026-04-05 21:18:00.092 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:18:00.342 [main] INFO  org.example.HibernateUtil - SessionFactory успешно создана
+2026-04-05 21:18:00.386 [main] DEBUG org.hibernate.SQL - 
+    select
+        nextval('user_table_SEQ')
+2026-04-05 21:18:00.407 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:00.414 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 52, Email: unique@mail.com
+2026-04-05 21:18:00.415 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по email: unique@mail.com
+2026-04-05 21:18:00.694 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.email=?
+2026-04-05 21:18:00.709 [main] INFO  org.example.UserDaoImpl - Пользователь найден по email: unique@mail.com
+2026-04-05 21:18:00.719 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: a@mail.com
+2026-04-05 21:18:00.720 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:00.721 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 53, Email: a@mail.com
+2026-04-05 21:18:00.722 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: b@mail.com
+2026-04-05 21:18:00.722 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:00.723 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 54, Email: b@mail.com
+2026-04-05 21:18:00.724 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:18:00.725 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:18:00.728 [main] INFO  org.example.UserDaoImpl - Найдено 4 пользователей
+2026-04-05 21:18:00.738 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: old@mail.com
+2026-04-05 21:18:00.738 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:00.740 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 55, Email: old@mail.com
+2026-04-05 21:18:00.740 [main] DEBUG org.example.UserDaoImpl - Попытка обновить пользователя с ID: 55
+2026-04-05 21:18:00.746 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:00.751 [main] DEBUG org.hibernate.SQL - 
+    update
+        user_table 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2026-04-05 21:18:00.753 [main] INFO  org.example.UserDaoImpl - Пользователь успешно обновлён. ID: 55, Email: old@mail.com
+2026-04-05 21:18:00.754 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 55
+2026-04-05 21:18:00.754 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:00.755 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 55, Email: old@mail.com
+2026-04-05 21:18:00.758 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: del@mail.com
+2026-04-05 21:18:00.758 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:00.760 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 56, Email: del@mail.com
+2026-04-05 21:18:00.760 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 56
+2026-04-05 21:18:00.760 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:00.763 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:00.764 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 56, Email: del@mail.com
+2026-04-05 21:18:00.764 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 56
+2026-04-05 21:18:00.765 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:00.765 [main] ERROR org.example.UserDaoImpl - Ошибка при поиске пользователя по ID: 56
+jakarta.persistence.EntityNotFoundException: No entity of type `org.example.UserEntity` existed for key `56`
+	at org.hibernate.internal.AbstractSharedSessionContract.notFound(AbstractSharedSessionContract.java:428)
+	at org.hibernate.internal.AbstractSharedSessionContract.get(AbstractSharedSessionContract.java:482)
+	at org.hibernate.internal.SessionImpl.get(SessionImpl.java:151)
+	at org.example.UserDaoImpl.getUserById(UserDaoImpl.java:35)
+	at org.example.UserDaoImplIT.testDeleteUser(UserDaoImplIT.java:67)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2026-04-05 21:18:00.769 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: test@test.com
+2026-04-05 21:18:00.770 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:00.780 [main] WARN  org.hibernate.orm.jdbc.error - HHH000247: ErrorCode: 0, SQLState: 23505
+2026-04-05 21:18:00.781 [main] WARN  org.hibernate.orm.jdbc.error - ERROR: duplicate key value violates unique constraint "User_email_key"
+  Подробности: Key (email)=(test@test.com) already exists.
+2026-04-05 21:18:00.784 [main] ERROR org.example.UserDaoImpl - Ошибка при сохранении пользователя с email: test@test.com
+org.hibernate.exception.ConstraintViolationException: could not execute statement [ERROR: duplicate key value violates unique constraint "User_email_key"
+  Подробности: Key (email)=(test@test.com) already exists.] [insert into user_table (age,created_at,email,name,id) values (?,?,?,?,?)]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:73)
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:34)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:115)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:189)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:145)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:53)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:65)
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:54)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:180)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:120)
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:93)
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:108)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:634)
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:505)
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:381)
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:40)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:134)
+	at org.hibernate.internal.SessionImpl.fireFlush(SessionImpl.java:1403)
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:442)
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2025)
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1947)
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:426)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:166)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commitNoRollbackOnly(JdbcResourceLocalTransactionCoordinatorImpl.java:251)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:241)
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:89)
+	at org.example.UserDaoImpl.saveUser(UserDaoImpl.java:20)
+	at org.example.UserDaoImplIT.testSaveAndFindUser(UserDaoImplIT.java:35)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+Caused by: org.postgresql.util.PSQLException: ERROR: duplicate key value violates unique constraint "User_email_key"
+  Подробности: Key (email)=(test@test.com) already exists.
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2875)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2560)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:429)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:526)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:436)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:196)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:157)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:185)
+	... 92 common frames omitted
+2026-04-05 21:18:00.786 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 57
+2026-04-05 21:18:00.788 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:00.788 [main] ERROR org.example.UserDaoImpl - Ошибка при поиске пользователя по ID: 57
+jakarta.persistence.EntityNotFoundException: No entity of type `org.example.UserEntity` existed for key `57`
+	at org.hibernate.internal.AbstractSharedSessionContract.notFound(AbstractSharedSessionContract.java:428)
+	at org.hibernate.internal.AbstractSharedSessionContract.get(AbstractSharedSessionContract.java:482)
+	at org.hibernate.internal.SessionImpl.get(SessionImpl.java:151)
+	at org.example.UserDaoImpl.getUserById(UserDaoImpl.java:35)
+	at org.example.UserDaoImplIT.testSaveAndFindUser(UserDaoImplIT.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2026-04-05 21:18:00.793 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:18:00.794 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:18:36.066 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:18:36.233 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-05 21:18:36.891 [main] DEBUG org.hibernate.SQL - 
+    create global temporary table HTE_user_table(age integer, createdAt date, rn_ integer not null, id bigint, email varchar(255), name varchar(255), primary key (rn_)) transactional
+2026-04-05 21:18:37.007 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:18:37.009 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:18:37.012 [main] DEBUG org.hibernate.SQL - 
+    create sequence user_table_SEQ start with 1 increment by 50
+2026-04-05 21:18:37.015 [main] DEBUG org.hibernate.SQL - 
+    create table user_table (
+        age integer,
+        created_at date,
+        id bigint not null,
+        email varchar(255),
+        name varchar(255),
+        primary key (id)
+    )
+2026-04-05 21:18:37.025 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:18:37.026 [main] INFO  org.example.HibernateUtil - Инициализация Hibernate SessionFactory...
+2026-04-05 21:18:37.050 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:18:37.249 [main] INFO  org.example.HibernateUtil - SessionFactory успешно создана
+2026-04-05 21:18:37.489 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:18:37.504 [main] INFO  org.example.UserDaoImpl - Найдено 5 пользователей
+2026-04-05 21:18:37.504 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 6
+2026-04-05 21:18:37.510 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.528 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.532 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 6, Email: test@test.com
+2026-04-05 21:18:37.532 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 52
+2026-04-05 21:18:37.533 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.534 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.535 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 52, Email: unique@mail.com
+2026-04-05 21:18:37.535 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 53
+2026-04-05 21:18:37.535 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.537 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.538 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 53, Email: a@mail.com
+2026-04-05 21:18:37.538 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 54
+2026-04-05 21:18:37.538 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.539 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.539 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 54, Email: b@mail.com
+2026-04-05 21:18:37.540 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 55
+2026-04-05 21:18:37.540 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.541 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.542 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 55, Email: old@mail.com
+2026-04-05 21:18:37.544 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: unique@mail.com
+2026-04-05 21:18:37.547 [main] DEBUG org.hibernate.SQL - 
+    select
+        nextval('user_table_SEQ')
+2026-04-05 21:18:37.551 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:37.553 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 102, Email: unique@mail.com
+2026-04-05 21:18:37.553 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по email: unique@mail.com
+2026-04-05 21:18:37.579 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.email=?
+2026-04-05 21:18:37.581 [main] INFO  org.example.UserDaoImpl - Пользователь найден по email: unique@mail.com
+2026-04-05 21:18:37.588 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:18:37.591 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:18:37.592 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:18:37.593 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 102
+2026-04-05 21:18:37.593 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.594 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.595 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 102, Email: unique@mail.com
+2026-04-05 21:18:37.595 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: a@mail.com
+2026-04-05 21:18:37.596 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:37.597 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 103, Email: a@mail.com
+2026-04-05 21:18:37.597 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: b@mail.com
+2026-04-05 21:18:37.597 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:37.598 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 104, Email: b@mail.com
+2026-04-05 21:18:37.598 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:18:37.599 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:18:37.599 [main] INFO  org.example.UserDaoImpl - Найдено 2 пользователей
+2026-04-05 21:18:37.601 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:18:37.602 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:18:37.603 [main] INFO  org.example.UserDaoImpl - Найдено 2 пользователей
+2026-04-05 21:18:37.604 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 103
+2026-04-05 21:18:37.604 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.605 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.605 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 103, Email: a@mail.com
+2026-04-05 21:18:37.605 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 104
+2026-04-05 21:18:37.606 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.607 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.607 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 104, Email: b@mail.com
+2026-04-05 21:18:37.607 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: old@mail.com
+2026-04-05 21:18:37.608 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:37.609 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 105, Email: old@mail.com
+2026-04-05 21:18:37.609 [main] DEBUG org.example.UserDaoImpl - Попытка обновить пользователя с ID: 105
+2026-04-05 21:18:37.611 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.614 [main] DEBUG org.hibernate.SQL - 
+    update
+        user_table 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2026-04-05 21:18:37.616 [main] INFO  org.example.UserDaoImpl - Пользователь успешно обновлён. ID: 105, Email: old@mail.com
+2026-04-05 21:18:37.616 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 105
+2026-04-05 21:18:37.616 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.617 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 105, Email: old@mail.com
+2026-04-05 21:18:37.618 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:18:37.619 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:18:37.620 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:18:37.620 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 105
+2026-04-05 21:18:37.620 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.621 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.621 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 105, Email: old@mail.com
+2026-04-05 21:18:37.622 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: del@mail.com
+2026-04-05 21:18:37.622 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:37.623 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 106, Email: del@mail.com
+2026-04-05 21:18:37.623 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 106
+2026-04-05 21:18:37.624 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.624 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:18:37.625 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 106, Email: del@mail.com
+2026-04-05 21:18:37.625 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 106
+2026-04-05 21:18:37.625 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.626 [main] ERROR org.example.UserDaoImpl - Ошибка при поиске пользователя по ID: 106
+jakarta.persistence.EntityNotFoundException: No entity of type `org.example.UserEntity` existed for key `106`
+	at org.hibernate.internal.AbstractSharedSessionContract.notFound(AbstractSharedSessionContract.java:428)
+	at org.hibernate.internal.AbstractSharedSessionContract.get(AbstractSharedSessionContract.java:482)
+	at org.hibernate.internal.SessionImpl.get(SessionImpl.java:151)
+	at org.example.UserDaoImpl.getUserById(UserDaoImpl.java:35)
+	at org.example.UserDaoImplIT.testDeleteUser(UserDaoImplIT.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2026-04-05 21:18:37.629 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:18:37.630 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:18:37.630 [main] INFO  org.example.UserDaoImpl - Найдено 0 пользователей
+2026-04-05 21:18:37.631 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: test@test.com
+2026-04-05 21:18:37.631 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:18:37.632 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 107, Email: test@test.com
+2026-04-05 21:18:37.632 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 107
+2026-04-05 21:18:37.632 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:18:37.633 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 107, Email: test@test.com
+2026-04-05 21:18:37.635 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:18:37.636 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:19:26.410 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:19:26.581 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-05 21:19:27.240 [main] DEBUG org.hibernate.SQL - 
+    create global temporary table HTE_user_table(age integer, createdAt date, rn_ integer not null, id bigint, email varchar(255), name varchar(255), primary key (rn_)) transactional
+2026-04-05 21:19:27.342 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:19:27.343 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:19:27.347 [main] DEBUG org.hibernate.SQL - 
+    create sequence user_table_SEQ start with 1 increment by 50
+2026-04-05 21:19:27.350 [main] DEBUG org.hibernate.SQL - 
+    create table user_table (
+        age integer,
+        created_at date,
+        id bigint not null,
+        email varchar(255),
+        name varchar(255),
+        primary key (id)
+    )
+2026-04-05 21:19:27.360 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:27.361 [main] INFO  org.example.HibernateUtil - Инициализация Hibernate SessionFactory...
+2026-04-05 21:19:27.387 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:19:27.579 [main] INFO  org.example.HibernateUtil - SessionFactory успешно создана
+2026-04-05 21:19:27.825 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:27.846 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:19:27.847 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 107
+2026-04-05 21:19:27.854 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.866 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:27.869 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 107, Email: test@test.com
+2026-04-05 21:19:27.870 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: unique@mail.com
+2026-04-05 21:19:27.872 [main] DEBUG org.hibernate.SQL - 
+    select
+        nextval('user_table_SEQ')
+2026-04-05 21:19:27.878 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:27.879 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 152, Email: unique@mail.com
+2026-04-05 21:19:27.879 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по email: unique@mail.com
+2026-04-05 21:19:27.910 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.email=?
+2026-04-05 21:19:27.912 [main] INFO  org.example.UserDaoImpl - Пользователь найден по email: unique@mail.com
+2026-04-05 21:19:27.920 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:27.925 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:27.926 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:19:27.926 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 152
+2026-04-05 21:19:27.926 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.927 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:27.928 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 152, Email: unique@mail.com
+2026-04-05 21:19:27.929 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: a@mail.com
+2026-04-05 21:19:27.929 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:27.930 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 153, Email: a@mail.com
+2026-04-05 21:19:27.930 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: b@mail.com
+2026-04-05 21:19:27.931 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:27.932 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 154, Email: b@mail.com
+2026-04-05 21:19:27.932 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:27.933 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:27.935 [main] INFO  org.example.UserDaoImpl - Найдено 2 пользователей
+2026-04-05 21:19:27.937 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:27.938 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:27.942 [main] INFO  org.example.UserDaoImpl - Найдено 2 пользователей
+2026-04-05 21:19:27.942 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 153
+2026-04-05 21:19:27.942 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.945 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:27.946 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 153, Email: a@mail.com
+2026-04-05 21:19:27.946 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 154
+2026-04-05 21:19:27.947 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.948 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:27.949 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 154, Email: b@mail.com
+2026-04-05 21:19:27.949 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: old@mail.com
+2026-04-05 21:19:27.950 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:27.951 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 155, Email: old@mail.com
+2026-04-05 21:19:27.951 [main] DEBUG org.example.UserDaoImpl - Попытка обновить пользователя с ID: 155
+2026-04-05 21:19:27.953 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.957 [main] DEBUG org.hibernate.SQL - 
+    update
+        user_table 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2026-04-05 21:19:27.959 [main] INFO  org.example.UserDaoImpl - Пользователь успешно обновлён. ID: 155, Email: old@mail.com
+2026-04-05 21:19:27.959 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 155
+2026-04-05 21:19:27.959 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.960 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 155, Email: old@mail.com
+2026-04-05 21:19:27.962 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:27.963 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:27.965 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:19:27.965 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 155
+2026-04-05 21:19:27.965 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.966 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:27.967 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 155, Email: old@mail.com
+2026-04-05 21:19:27.967 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: del@mail.com
+2026-04-05 21:19:27.968 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:27.969 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 156, Email: del@mail.com
+2026-04-05 21:19:27.969 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 156
+2026-04-05 21:19:27.969 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.970 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:27.970 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 156, Email: del@mail.com
+2026-04-05 21:19:27.970 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 156
+2026-04-05 21:19:27.970 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.971 [main] ERROR org.example.UserDaoImpl - Ошибка при поиске пользователя по ID: 156
+jakarta.persistence.EntityNotFoundException: No entity of type `org.example.UserEntity` existed for key `156`
+	at org.hibernate.internal.AbstractSharedSessionContract.notFound(AbstractSharedSessionContract.java:428)
+	at org.hibernate.internal.AbstractSharedSessionContract.get(AbstractSharedSessionContract.java:482)
+	at org.hibernate.internal.SessionImpl.get(SessionImpl.java:151)
+	at org.example.UserDaoImpl.getUserById(UserDaoImpl.java:35)
+	at org.example.UserDaoImplIT.testDeleteUser(UserDaoImplIT.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2026-04-05 21:19:27.975 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:27.975 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:27.976 [main] INFO  org.example.UserDaoImpl - Найдено 0 пользователей
+2026-04-05 21:19:27.977 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: test@test.com
+2026-04-05 21:19:27.977 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:27.978 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 157, Email: test@test.com
+2026-04-05 21:19:27.978 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 157
+2026-04-05 21:19:27.978 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:27.979 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 157, Email: test@test.com
+2026-04-05 21:19:27.982 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:19:27.983 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:19:32.548 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:19:32.739 [main] WARN  org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-04-05 21:19:33.466 [main] DEBUG org.hibernate.SQL - 
+    create global temporary table HTE_user_table(age integer, createdAt date, rn_ integer not null, id bigint, email varchar(255), name varchar(255), primary key (rn_)) transactional
+2026-04-05 21:19:33.586 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:19:33.588 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
+2026-04-05 21:19:33.592 [main] DEBUG org.hibernate.SQL - 
+    create sequence user_table_SEQ start with 1 increment by 50
+2026-04-05 21:19:33.595 [main] DEBUG org.hibernate.SQL - 
+    create table user_table (
+        age integer,
+        created_at date,
+        id bigint not null,
+        email varchar(255),
+        name varchar(255),
+        primary key (id)
+    )
+2026-04-05 21:19:33.606 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:33.607 [main] INFO  org.example.HibernateUtil - Инициализация Hibernate SessionFactory...
+2026-04-05 21:19:33.637 [main] WARN  o.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-04-05 21:19:33.826 [main] INFO  org.example.HibernateUtil - SessionFactory успешно создана
+2026-04-05 21:19:34.091 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:34.107 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:19:34.107 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 157
+2026-04-05 21:19:34.113 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.126 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:34.129 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 157, Email: test@test.com
+2026-04-05 21:19:34.130 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: unique@mail.com
+2026-04-05 21:19:34.132 [main] DEBUG org.hibernate.SQL - 
+    select
+        nextval('user_table_SEQ')
+2026-04-05 21:19:34.137 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:34.139 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 202, Email: unique@mail.com
+2026-04-05 21:19:34.140 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по email: unique@mail.com
+2026-04-05 21:19:34.172 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.email=?
+2026-04-05 21:19:34.173 [main] INFO  org.example.UserDaoImpl - Пользователь найден по email: unique@mail.com
+2026-04-05 21:19:34.181 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:34.185 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:34.186 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:19:34.187 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 202
+2026-04-05 21:19:34.187 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.188 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:34.189 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 202, Email: unique@mail.com
+2026-04-05 21:19:34.189 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: a@mail.com
+2026-04-05 21:19:34.190 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:34.190 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 203, Email: a@mail.com
+2026-04-05 21:19:34.190 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: b@mail.com
+2026-04-05 21:19:34.191 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:34.192 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 204, Email: b@mail.com
+2026-04-05 21:19:34.192 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:34.192 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:34.193 [main] INFO  org.example.UserDaoImpl - Найдено 2 пользователей
+2026-04-05 21:19:34.196 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:34.197 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:34.200 [main] INFO  org.example.UserDaoImpl - Найдено 2 пользователей
+2026-04-05 21:19:34.200 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 203
+2026-04-05 21:19:34.200 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.201 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:34.202 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 203, Email: a@mail.com
+2026-04-05 21:19:34.202 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 204
+2026-04-05 21:19:34.202 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.203 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:34.204 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 204, Email: b@mail.com
+2026-04-05 21:19:34.204 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: old@mail.com
+2026-04-05 21:19:34.205 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:34.205 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 205, Email: old@mail.com
+2026-04-05 21:19:34.206 [main] DEBUG org.example.UserDaoImpl - Попытка обновить пользователя с ID: 205
+2026-04-05 21:19:34.207 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.211 [main] DEBUG org.hibernate.SQL - 
+    update
+        user_table 
+    set
+        age=?,
+        created_at=?,
+        email=?,
+        name=? 
+    where
+        id=?
+2026-04-05 21:19:34.212 [main] INFO  org.example.UserDaoImpl - Пользователь успешно обновлён. ID: 205, Email: old@mail.com
+2026-04-05 21:19:34.213 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 205
+2026-04-05 21:19:34.213 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.214 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 205, Email: old@mail.com
+2026-04-05 21:19:34.216 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:34.216 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:34.217 [main] INFO  org.example.UserDaoImpl - Найдено 1 пользователей
+2026-04-05 21:19:34.217 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 205
+2026-04-05 21:19:34.218 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.219 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:34.219 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 205, Email: old@mail.com
+2026-04-05 21:19:34.220 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: del@mail.com
+2026-04-05 21:19:34.220 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:34.221 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 206, Email: del@mail.com
+2026-04-05 21:19:34.221 [main] DEBUG org.example.UserDaoImpl - Попытка удалить пользователя с ID: 206
+2026-04-05 21:19:34.221 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.222 [main] DEBUG org.hibernate.SQL - 
+    delete 
+    from
+        user_table 
+    where
+        id=?
+2026-04-05 21:19:34.223 [main] INFO  org.example.UserDaoImpl - Пользователь успешно удалён. ID: 206, Email: del@mail.com
+2026-04-05 21:19:34.223 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 206
+2026-04-05 21:19:34.223 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.224 [main] ERROR org.example.UserDaoImpl - Ошибка при поиске пользователя по ID: 206
+jakarta.persistence.EntityNotFoundException: No entity of type `org.example.UserEntity` existed for key `206`
+	at org.hibernate.internal.AbstractSharedSessionContract.notFound(AbstractSharedSessionContract.java:428)
+	at org.hibernate.internal.AbstractSharedSessionContract.get(AbstractSharedSessionContract.java:482)
+	at org.hibernate.internal.SessionImpl.get(SessionImpl.java:151)
+	at org.example.UserDaoImpl.getUserById(UserDaoImpl.java:35)
+	at org.example.UserDaoImplIT.testDeleteUser(UserDaoImplIT.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:728)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:60)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:131)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:156)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:147)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:103)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:93)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:106)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:64)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:45)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:37)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:92)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:86)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$7(TestMethodTestDescriptor.java:218)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:214)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:139)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:69)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:151)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:41)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$6(NodeTestTask.java:155)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$8(NodeTestTask.java:141)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:137)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$9(NodeTestTask.java:139)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:73)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:95)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:35)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:57)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:54)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:198)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:169)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:93)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:141)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:57)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:103)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:85)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:47)
+	at org.junit.platform.launcher.core.SessionPerRequestLauncher.execute(SessionPerRequestLauncher.java:63)
+	at com.intellij.junit5.JUnit5IdeaTestRunner.startRunnerWithArgs(JUnit5IdeaTestRunner.java:57)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater$1.execute(IdeaTestRunner.java:38)
+	at com.intellij.rt.execution.junit.TestsRepeater.repeat(TestsRepeater.java:11)
+	at com.intellij.rt.junit.IdeaTestRunner$Repeater.startRunnerWithArgs(IdeaTestRunner.java:35)
+	at com.intellij.rt.junit.JUnitStarter.prepareStreamsAndStart(JUnitStarter.java:231)
+	at com.intellij.rt.junit.JUnitStarter.main(JUnitStarter.java:55)
+2026-04-05 21:19:34.227 [main] DEBUG org.example.UserDaoImpl - Запрос всех пользователей
+2026-04-05 21:19:34.228 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0
+2026-04-05 21:19:34.228 [main] INFO  org.example.UserDaoImpl - Найдено 0 пользователей
+2026-04-05 21:19:34.229 [main] DEBUG org.example.UserDaoImpl - Попытка сохранить пользователя: test@test.com
+2026-04-05 21:19:34.229 [main] DEBUG org.hibernate.SQL - 
+    insert 
+    into
+        user_table
+        (age, created_at, email, name, id) 
+    values
+        (?, ?, ?, ?, ?)
+2026-04-05 21:19:34.230 [main] INFO  org.example.UserDaoImpl - Пользователь успешно сохранён. ID: 207, Email: test@test.com
+2026-04-05 21:19:34.230 [main] DEBUG org.example.UserDaoImpl - Поиск пользователя по ID: 207
+2026-04-05 21:19:34.230 [main] DEBUG org.hibernate.SQL - 
+    select
+        ue1_0.id,
+        ue1_0.age,
+        ue1_0.created_at,
+        ue1_0.email,
+        ue1_0.name 
+    from
+        user_table ue1_0 
+    where
+        ue1_0.id=?
+2026-04-05 21:19:34.231 [main] INFO  org.example.UserDaoImpl - Пользователь найден. ID: 207, Email: test@test.com
+2026-04-05 21:19:34.235 [main] DEBUG org.hibernate.SQL - 
+    drop table if exists user_table cascade 
+2026-04-05 21:19:34.237 [main] DEBUG org.hibernate.SQL - 
+    drop sequence if exists user_table_SEQ
